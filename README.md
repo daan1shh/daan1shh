@@ -16,13 +16,12 @@
 
 ### About me
 
-I'm a master's student in **Economics and Finance at the University of Tübingen**, with 14 months of full-time experience as a **Pricing Strategy Analyst** before that. I like building things that turn messy market data into numbers people can act on: valuation models, risk monitors, pricing engines.
+I'm doing a master's in **Economics and Finance at the University of Tübingen**, and most of what I learn ends up as code. If a lecture leaves me with a question about markets, I'd rather answer it in Python than read the answer: how often a VaR model is wrong, what an option is really worth, whether a trading signal survives out of sample. I like small, honest tools with real data behind them and code someone else can read.
 
-- Working on **quant finance, risk analytics and financial modelling**
-- Core member of the **BFS Society e.V.** Global Markets Research Team. Latest piece: *The Slow Erosion of Dollar Primacy?*
-- Joining **DWS** as a **Risk Manager**
+- Currently a **Risk Management Intern** at **Deutsche Asset Management (DWS)** in Frankfurt
+- Mostly writing Python, with R, SQL and MATLAB when a project calls for it
+- Building around **quant finance, risk analytics and financial modelling**
 - English (C1), German (B1, getting better), Hindi & Urdu (native)
-- Off the clock: self-taught guitar, Himalayan treks, poetry, short films
 
 ---
 
@@ -101,7 +100,7 @@ Group project backtesting MA crossover, RSI and Donchian signals on US sector ET
 
 | Role | Where & when |
 |---|---|
-| **Risk Manager** | DWS · upcoming |
+| **Risk Management Intern** | Deutsche Asset Management (DWS), Frankfurt · 2026 to 2027 |
 | **M.Sc. Economics & Finance** | Universität Tübingen · 2025 to present |
 | **Pricing Strategy Analyst** | Frowish, New Delhi · 2024 to 2025 · ~4% margin improvement |
 | **Business Analyst Intern** | Outlook Publishing, New Delhi · 2022 · forecasting & Power BI dashboards |
