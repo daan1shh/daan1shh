@@ -16,9 +16,8 @@
 
 ### About me
 
-I'm doing a master's in **Economics and Finance at the University of Tübingen**, and most of what I learn ends up as code. I work on projects that help me and the people around me with things we actually need, like keeping an eye on fund risk, pricing an option properly or spotting the odd transaction in a pile of bank data.
+I'm an MSc candidate in **Economics and Finance at the University of Tübingen**, and most of what I learn ends up as code. I work on projects that help me and the people around me with things we actually need, like keeping an eye on fund risk, pricing an option properly or spotting the odd transaction in a pile of bank data.
 
-- Currently a **Risk Management Intern** at **Deutsche Asset Management (DWS)** in Frankfurt
 - Mostly writing Python, with R, SQL and MATLAB when a project calls for it
 - Building around **quant finance, risk analytics and financial modelling**
 - English (C1), German (B1, getting better), Hindi & Urdu (native)
@@ -100,7 +99,7 @@ Group project backtesting MA crossover, RSI and Donchian signals on US sector ET
 
 | Role | Where & when |
 |---|---|
-| **Risk Management Intern** | Deutsche Asset Management (DWS), Frankfurt · 2026 to 2027 |
+| **Investment Risk Management** | Deutsche Asset Management (DWS), Frankfurt · 2026 to 2027 |
 | **M.Sc. Economics & Finance** | Universität Tübingen · 2025 to present |
 | **Pricing Strategy Analyst** | Frowish, New Delhi · 2024 to 2025 · ~4% margin improvement |
 | **Business Analyst Intern** | Outlook Publishing, New Delhi · 2022 · forecasting & Power BI dashboards |
