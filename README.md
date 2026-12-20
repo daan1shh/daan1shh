@@ -16,7 +16,7 @@
 
 ### About me
 
-I'm doing a master's in **Economics and Finance at the University of Tübingen**, and most of what I learn ends up as code. If a lecture leaves me with a question about markets, I'd rather answer it in Python than read the answer: how often a VaR model is wrong, what an option is really worth, whether a trading signal survives out of sample. I like small, honest tools with real data behind them and code someone else can read.
+I'm doing a master's in **Economics and Finance at the University of Tübingen**, and most of what I learn ends up as code. I work on projects that help me and the people around me with things we actually need, like keeping an eye on fund risk, pricing an option properly or spotting the odd transaction in a pile of bank data.
 
 - Currently a **Risk Management Intern** at **Deutsche Asset Management (DWS)** in Frankfurt
 - Mostly writing Python, with R, SQL and MATLAB when a project calls for it
